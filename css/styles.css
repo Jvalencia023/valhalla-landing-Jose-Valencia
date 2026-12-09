@@ -45,3 +45,67 @@ h2 {
   margin-bottom: 0.5rem;
   font-family: var(--font-primary);
 }
+p {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+  font-family: var(--font-primary);
+}
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+}
+
+.button {
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  border-radius: var(--radius-pill);
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  width: fit-content;
+  height: fit-content;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-background);
+    width: 100%;
+    height: 6rem;
+}
+.header img {
+  max-width: 30%;
+  height: 100%;
+}
+.header nav {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    list-style: none;
+    width: 100%;
+}
+
+.header nav li {
+    display: inline-block;
+    margin-right: 1rem;
+}
+.header nav a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem;
+}
