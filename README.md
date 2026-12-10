@@ -1,4 +1,4 @@
-# PruebaPrueba 
+# Prueba
 Valhalla-Landing Page
 
 Desarrollado por Jose Valencia
